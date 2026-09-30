@@ -243,14 +243,16 @@ function cb_free_checkout_url() {
 /**
  * Canonical URL of the standalone Chatbotistic dashboard app.
  *
- * The dashboard lives at app.chatbotistic.com (Next.js app) — the
- * WordPress site stays marketing + billing + license server, and members
- * click through to the app from every "Open Dashboard" CTA.
+ * The dashboard lives at crm.chatbotistic.com (Next.js app on the VPS
+ * tunnel) — the WordPress site stays marketing + billing + license
+ * server, and members click through to the CRM from every "Open
+ * Dashboard" CTA. app.chatbotistic.com is the provider white-label
+ * (CNAME services.tochat.be): widget/marketplace paths only.
  *
  * Resolution order:
  *   1. `cb_dashboard_url` option (set via wp option / WP-CLI — the theme
  *      has no settings screen, so this is the per-site override hook)
- *   2. The hard default https://app.chatbotistic.com
+ *   2. The hard default https://crm.chatbotistic.com
  * The result is filterable via `cb_dashboard_url` for staging deploys.
  *
  * @param string $path Optional path appended to the base, e.g. 'docs'.
@@ -259,7 +261,7 @@ function cb_free_checkout_url() {
 function cb_dashboard_url( $path = '' ) {
 	$base = trim( (string) get_option( 'cb_dashboard_url', '' ) );
 	if ( '' === $base ) {
-		$base = 'https://app.chatbotistic.com';
+		$base = 'https://crm.chatbotistic.com';
 	}
 	$url = untrailingslashit( $base ) . '/' . ltrim( (string) $path, '/' );
 	return (string) apply_filters( 'cb_dashboard_url', $url, $path );

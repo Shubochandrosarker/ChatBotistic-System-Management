@@ -356,7 +356,7 @@ $cb_faqs = array(
 					<h3><?php esc_html_e( 'Setting up a custom domain', 'chatbotistic' ); ?></h3>
 					<ol>
 						<li><?php echo wp_kses( __( 'Pick a subdomain you control, e.g. <code>chat.yourbrand.com</code>.', 'chatbotistic' ), array( 'code' => array() ) ); ?></li>
-						<li><?php echo wp_kses( __( 'Keep the Chatbotistic dashboard at <code>app.chatbotistic.com</code>. The backend API remains on <code>services.tochat.be</code>.', 'chatbotistic' ), array( 'code' => array() ) ); ?></li>
+						<li><?php echo wp_kses( __( 'The Chatbotistic CRM lives at <code>crm.chatbotistic.com</code>. The white-label widget studio remains on <code>app.chatbotistic.com</code> (backend <code>services.tochat.be</code>).', 'chatbotistic' ), array( 'code' => array() ) ); ?></li>
 						<li><?php esc_html_e( 'Do not point the dashboard hostname at the backend API: that would bypass the branded dashboard and can cause a routing failure.', 'chatbotistic' ); ?></li>
 						<li><?php esc_html_e( 'If you need another customer-facing hostname later, provision it as a separate app route and verify TLS, host routing, and the white-label provider configuration first.', 'chatbotistic' ); ?></li>
 					</ol>
