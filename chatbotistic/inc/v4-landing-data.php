@@ -59,7 +59,7 @@ function cb_v4_use_cases() {
 			'flow' => array( __( 'Create a client workspace', 'chatbotistic' ), __( 'Drop in a widget template', 'chatbotistic' ), __( 'Connect their WordPress site', 'chatbotistic' ), __( 'Leads route to the right team', 'chatbotistic' ), __( 'Share the white-label dashboard', 'chatbotistic' ) ),
 			'modules' => array( 'White Label Dashboard', 'Multi-Agent Inbox', 'WordPress Connector', 'Analytics', 'API & Webhooks' ),
 			'metrics' => array( array( '$240', __( 'Avg. monthly revenue per client', 'chatbotistic' ) ), array( '< 30 min', __( 'Setup time per client', 'chatbotistic' ) ), array( '380+', __( 'Agency partners onboarded', 'chatbotistic' ) ) ),
-			'plan' => 'Agency', 'plan_note' => __( 'Unlimited widgets, white-label, and team agents.', 'chatbotistic' ),
+			'plan' => 'Agency', 'plan_note' => __( 'Full white-label with a custom domain, 30 chatbot widgets, and 10 client sub-accounts.', 'chatbotistic' ),
 			'faqs' => array(
 				array( __( 'Can clients log in under my brand?', 'chatbotistic' ), __( 'Yes. On Agency and Lifetime the entire dashboard, domain, and emails carry your branding — clients never see Chatbotistic.', 'chatbotistic' ) ),
 				array( __( 'How is billing handled?', 'chatbotistic' ), __( 'You bill clients directly and keep the margin. Chatbotistic charges you one Agency subscription.', 'chatbotistic' ) ),
@@ -171,7 +171,7 @@ function cb_v4_use_cases() {
 			'flow' => array( __( 'Install the plugin', 'chatbotistic' ), __( 'Paste the account key', 'chatbotistic' ), __( 'Embed via shortcode', 'chatbotistic' ), __( 'Hand off to the client', 'chatbotistic' ), __( 'Bill a monthly retainer', 'chatbotistic' ) ),
 			'modules' => array( 'WordPress Connector', 'White Label Dashboard', 'AI Chatbot', 'Booking Forms' ),
 			'metrics' => array( array( '1 plugin', __( 'Across every client', 'chatbotistic' ) ), array( '5 min', __( 'To go live per site', 'chatbotistic' ) ), array( '$', __( 'New recurring revenue', 'chatbotistic' ) ) ),
-			'plan' => 'Agency', 'plan_note' => __( 'White-label and unlimited client widgets.', 'chatbotistic' ),
+			'plan' => 'Agency', 'plan_note' => __( 'Full white-label with a custom domain, 30 chatbot widgets, and 10 client sub-accounts.', 'chatbotistic' ),
 			'faqs' => array(
 				array( __( 'Is it really native to WordPress?', 'chatbotistic' ), __( 'Yes — Chatbotistic is part of the WordPressistic ecosystem with a lightweight, theme-respecting plugin.', 'chatbotistic' ) ),
 				array( __( 'Can I resell to clients?', 'chatbotistic' ), __( 'Yes, the Agency plan white-labels the dashboard and widgets for reselling.', 'chatbotistic' ) ),
@@ -375,7 +375,7 @@ function cb_v4_products() {
 			'title'   => __( 'A premium AI platform you can sell as your own.', 'chatbotistic' ),
 			'sub'     => __( 'Productize chatbots, WhatsApp, and bookings. Add a recurring revenue stream — without building a SaaS from scratch.', 'chatbotistic' ),
 			'split_title' => __( 'Built for agencies that want to scale', 'chatbotistic' ),
-			'split_lead'  => __( 'Workspace-per-client, white-label dashboards, isolated billing, and unlimited widgets on the Agency plan. Bill clients monthly, keep the margin, and let Chatbotistic power the platform.', 'chatbotistic' ),
+			'split_lead'  => __( 'The Agency plan includes full white-label with a custom domain, 30 chatbot widgets, and 10 client sub-accounts.', 'chatbotistic' ),
 			'grid_title'  => __( 'Built for agencies that want to scale', 'chatbotistic' ),
 			'cta_title'   => __( 'Add Chatbotistic to your agency stack — and your invoices.', 'chatbotistic' ),
 			'metrics' => array(
@@ -387,7 +387,7 @@ function cb_v4_products() {
 				array( __( 'Sell chatbot widgets to clients', 'chatbotistic' ), __( 'Productize chatbots, WhatsApp, and booking as a monthly service.', 'chatbotistic' ) ),
 				array( __( 'White label dashboard', 'chatbotistic' ), __( 'Your logo, your domain, your client login. We disappear.', 'chatbotistic' ) ),
 				array( __( 'Client management', 'chatbotistic' ), __( 'Workspace-per-client with isolated inboxes, billing, and roles.', 'chatbotistic' ) ),
-				array( __( 'Unlimited widgets', 'chatbotistic' ), __( 'No per-widget pricing on Agency. Build, launch, repeat.', 'chatbotistic' ) ),
+				array( __( '30 chatbot widgets', 'chatbotistic' ), __( 'Agency includes 30 chatbot widgets and unlimited WhatsApp agents. See Pricing for current plan limits.', 'chatbotistic' ) ),
 				array( __( 'Custom branding', 'chatbotistic' ), __( 'Theme colors, custom CSS, email templates, and onboarding emails.', 'chatbotistic' ) ),
 				array( __( 'API integrations', 'chatbotistic' ), __( 'Connect Chatbotistic into your existing agency stack.', 'chatbotistic' ) ),
 				array( __( 'Agency pricing', 'chatbotistic' ), __( 'Volume tiers, lifetime deals, and partner co-marketing.', 'chatbotistic' ) ),
